@@ -27,7 +27,9 @@ void PreviewWindowFramePaint(QImage &preview, const style::palette &palette, QRe
 #include "platform/mac/window_title_mac.h"
 #elif defined Q_OS_WIN // Q_OS_MAC
 #include "platform/win/window_title_win.h"
-#else // Q_OS_MAC || Q_OS_WIN
+#elif defined Q_OS_UNIX // Q_OS_MAC || Q_OS_WIN
+#include "platform/linux/window_title_linux.h"
+#else // Q_OS_MAC || Q_OS_WIN || Q_OS_UNIX
 
 namespace Platform {
 
@@ -49,4 +51,4 @@ inline void PreviewWindowFramePaint(QImage &preview, const style::palette &palet
 
 } // namespace Platform
 
-#endif // Q_OS_MAC || Q_OS_WIN
+#endif // Q_OS_MAC || Q_OS_WIN || Q_OS_UNIX
