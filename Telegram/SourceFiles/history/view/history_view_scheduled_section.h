@@ -240,4 +240,4 @@ private:
 
 };
 
-} // namespace HistoryScheduled
+} // namespace HistoryView
