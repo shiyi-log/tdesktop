@@ -28,6 +28,8 @@ public:
 	FormSummary(
 		QWidget *parent,
 		const Invoice &invoice,
+		const RequestedInformation &current,
+		const ShippingOptions &options,
 		not_null<PanelDelegate*> delegate);
 
 private:
@@ -37,7 +39,13 @@ private:
 	[[nodiscard]] not_null<Ui::RpWidget*> setupContent();
 	void updateControlsGeometry();
 
+	[[nodiscard]] QString computeAmount(int64 amount) const;
+	[[nodiscard]] QString computeTotalAmount() const;
+
 	const not_null<PanelDelegate*> _delegate;
+	Invoice _invoice;
+	ShippingOptions _options;
+	RequestedInformation _information;
 	object_ptr<ScrollArea> _scroll;
 	object_ptr<FadeShadow> _topShadow;
 	object_ptr<FadeShadow> _bottomShadow;
