@@ -29,6 +29,7 @@ public:
 		QWidget *parent,
 		const Invoice &invoice,
 		const RequestedInformation &current,
+		const NativePaymentDetails &native,
 		const ShippingOptions &options,
 		not_null<PanelDelegate*> delegate);
 
@@ -44,6 +45,7 @@ private:
 
 	const not_null<PanelDelegate*> _delegate;
 	Invoice _invoice;
+	NativePaymentDetails _native;
 	ShippingOptions _options;
 	RequestedInformation _information;
 	object_ptr<ScrollArea> _scroll;
