@@ -51,7 +51,7 @@ APIClient::APIClient(PaymentConfiguration configuration)
 : _apiUrl("https://" + APIURLBase())
 , _configuration(configuration) {
 	_additionalHttpHeaders = {
-		{ "X-Stripe-User-Agent",  StripeUserAgentDetails() },
+		{ "X-Stripe-User-Agent", StripeUserAgentDetails() },
 		{ "Stripe-Version", StripeAPIVersion() },
 		{ "Authorization", "Bearer " + _configuration.publishableKey },
 	};
