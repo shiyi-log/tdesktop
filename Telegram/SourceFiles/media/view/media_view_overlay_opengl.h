@@ -8,7 +8,6 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 #pragma once
 
 #include "media/view/media_view_overlay_renderer.h"
-#include "ui/gl/gl_surface.h"
 #include "ui/gl/gl_image.h"
 #include "ui/gl/gl_primitives.h"
 
@@ -74,7 +73,7 @@ private:
 	void paintCaption(QRect outer, float64 opacity) override;
 	void paintGroupThumbs(QRect outer, float64 opacity) override;
 
-	void invalidate() override;
+	void invalidate();
 
 	void paintUsingRaster(
 		Ui::GL::Image &image,
