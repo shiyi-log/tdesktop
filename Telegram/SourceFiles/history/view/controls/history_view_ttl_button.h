@@ -7,19 +7,13 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
-#include "ui/widgets/buttons.h"
+#include "ui/widgets/icon_button_with_text.h"
 
 namespace Ui {
 class Show;
 } // namespace Ui
 
 namespace HistoryView::Controls {
-
-void AutoDeleteSettingsMenu(
-	not_null<Ui::RpWidget*> parent,
-	std::shared_ptr<Ui::Show> show,
-	not_null<PeerData*> peer,
-	rpl::producer<> triggers);
 
 class TTLButton final {
 public:
@@ -40,7 +34,7 @@ public:
 
 private:
 	const not_null<PeerData*> _peer;
-	Ui::IconButton _button;
+	Ui::IconButtonWithText _button;
 
 };
 
