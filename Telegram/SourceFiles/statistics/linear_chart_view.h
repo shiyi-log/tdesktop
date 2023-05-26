@@ -13,9 +13,12 @@ struct StatisticalChart;
 
 namespace Statistic {
 
+struct Limits;
+
 void PaintLinearChartView(
 	QPainter &p,
 	const Data::StatisticalChart &chartData,
+	const Limits &xPercentageLimits,
 	const QRect &rect);
 
 } // namespace Statistic
