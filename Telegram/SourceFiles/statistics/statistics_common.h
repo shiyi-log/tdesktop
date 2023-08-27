@@ -14,4 +14,8 @@ struct Limits final {
 	float64 max = 0;
 };
 
+enum class ChartViewType {
+	Linear,
+};
+
 } // namespace Statistic
