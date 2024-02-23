@@ -96,8 +96,7 @@ constexpr auto kRequestTimeLimit = 60 * crl::time(1000);
 } // namespace
 
 bool IsScheduledMsgId(MsgId id) {
-	return (id > ServerMaxMsgId)
-		&& (id < ServerMaxMsgId + ScheduledMsgIdsRange);
+	return (id > ServerMaxMsgId) && (id < ScheduledMaxMsgId);
 }
 
 ScheduledMessages::ScheduledMessages(not_null<Session*> owner)
