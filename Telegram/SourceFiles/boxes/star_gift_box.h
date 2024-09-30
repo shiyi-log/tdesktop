@@ -14,12 +14,10 @@ class SessionController;
 namespace Ui {
 
 void ChooseStarGiftRecipient(
-	not_null<Window::SessionController*> controller,
-	Fn<void()> gifted);
+	not_null<Window::SessionController*> controller);
 
 void ShowStarGiftBox(
 	not_null<Window::SessionController*> controller,
-	not_null<PeerData*> peer,
-	Fn<void()> gifted);
+	not_null<PeerData*> peer);
 
 } // namespace Ui
