@@ -36,6 +36,7 @@ public:
 
 private:
 	std::unique_ptr<PeerListState> _listState;
+
 };
 
 class Widget final : public ContentWidget {

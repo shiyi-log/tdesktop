@@ -7,22 +7,14 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #include "info/requests_list/info_requests_list_widget.h"
 
-#include "api/api_chat_participants.h"
-#include "apiwrap.h"
 #include "boxes/peers/edit_peer_requests_box.h"
-#include "boxes/peer_list_box.h"
 #include "data/data_channel.h"
-#include "data/data_peer_values.h"
-#include "data/data_session.h"
 #include "info/info_controller.h"
-#include "main/main_session.h"
 #include "ui/widgets/scroll_area.h"
 #include "ui/search_field_controller.h"
 #include "ui/ui_utility.h"
 #include "lang/lang_keys.h"
 #include "styles/style_info.h"
-#include "styles/style_widgets.h"
-#include "boxes/peers/edit_peer_requests_box.h"
 
 namespace Info::RequestsList {
 namespace {
