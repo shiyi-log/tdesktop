@@ -7,6 +7,7 @@ https://github.com/telegramdesktop/tdesktop/blob/master/LEGAL
 */
 #pragma once
 
+#include "dialogs/ui/dialogs_quick_action.h"
 #include "ui/controls/swipe_handler_data.h"
 
 namespace Lottie {
@@ -16,15 +17,6 @@ class Icon;
 namespace Dialogs::Ui {
 
 using namespace ::Ui;
-
-enum class QuickDialogAction {
-	Mute,
-	Pin,
-	Read,
-	Archive,
-	Delete,
-	Disabled,
-};
 
 enum class QuickDialogActionLabel {
 	Mute,
