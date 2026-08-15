@@ -1,44 +1,10 @@
-# tdesktop 中文说明
+# Telegram Desktop 中文说明
 
-## 项目简介
+## 项目定位
+Telegram Desktop 的 C++/Qt 桌面客户端下游源码，覆盖 Windows、macOS 和 Linux；当前分支的定制补丁以本仓库为准。
 
-Telegram Desktop messaging app
+## 目录结构
+`Telegram/` 为客户端核心，`cmake/` 和 `CMakeLists.txt` 为构建配置，`lib/` 为基础库，`docs/` 为开发资料，`.github/` 为 CI。
 
-本文件用于帮助中文使用者快速了解仓库。项目的实际行为、依赖版本和部署方式以当前分支中的源码及配置文件为准。
-
-## 仓库信息
-
-- 默认分支：`dev`
-- 主要技术：Batchfile、C、C++、CMake、CSS、Dockerfile、Inno Setup、JavaScript、Objective-C、Objective-C++、Python、Shell、VBScript
-- 中文文档：`README.zh-CN.md`
-
-## 主要内容
-
-- `.cursor`
-- `.cursorignore`
-- `.devcontainer.json`
-- `.gitattributes`
-- `.github`
-- `.gitignore`
-- `.gitmodules`
-- `CMakeLists.txt`
-- `LEGAL`
-- `LICENSE`
-
-## 获取项目
-
-```bash
-git clone https://github.com/shiyi-log/tdesktop.git
-cd tdesktop
-```
-
-## 使用说明
-
-1. 先查看仓库根目录中的 README、依赖清单、示例配置和部署脚本。
-2. 按项目提供的示例创建本地配置；不要把令牌、私钥、密码或生产环境配置提交到 Git。
-3. 安装与源码匹配的运行时和依赖版本，再执行仓库已有的启动、构建或测试命令。
-4. 在用于生产环境前，请自行完成配置审查、权限检查、备份和完整测试。
-
-## 维护说明
-
-如代码与本文档存在差异，应以代码和最新提交为准，并在修改功能时同步更新中文说明。
+## 构建提示
+仓库含子模块，必须递归克隆；先按 README 和 docs 配置 Qt、CMake、编译器、平台 SDK 及 API 凭据，再执行 `cmake -S . -B build && cmake --build build --parallel`。发布时遵守 GPLv3、OpenSSL 例外和第三方通知要求。
